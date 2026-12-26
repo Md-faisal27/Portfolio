@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammed Faisal — AI/ML &amp; Data Analysis | B.Tech CSE Student</title>
+    <meta
+      name="description"
+      content="Portfolio of Mohammed Faisal, a B.Tech CSE student at MMMUT Gorakhpur with hands-on experience in Python, data analysis, and machine learning. Seeking an AI/ML or data analysis internship or entry-level role."
+    />
+    <meta name="author" content="Mohammed Faisal" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#070B12" id="theme-color-meta" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohammed Faisal — AI/ML &amp; Data Analysis Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE student looking for an AI/ML or data analysis internship or entry-level role. Explore projects including Sahayak AI and ABTalks."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Mohammed Faisal — AI/ML &amp; Data Analysis Portfolio" />
+    <meta
+      name="twitter:description"
+      content="B.Tech CSE student looking for an AI/ML or data analysis internship or entry-level role. Projects: Sahayak AI and ABTalks."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mf-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.getElementById('theme-color-meta');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#070B12' : '#F7F9FC');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

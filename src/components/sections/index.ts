@@ -1,0 +1,7 @@
+export { About } from './About'
+export { Certifications } from './Certifications'
+export { Contact } from './Contact'
+export { Hero } from './Hero'
+export { Projects } from './Projects'
+export { Skills } from './Skills'
+export { TimelineSection } from './TimelineSection'
